@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Игровой автомат: Линии</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Игровой автомат: Линии</h1>
+        
+        <!-- Интерфейс -->
+        <div class="ui">
+            <div>Баланс: <span id="balance">1000</span> KR</div>
+            <div>
+                Ставка:
+                <button onclick="changeBet(-10)">−</button>
+                <span id="bet">10</span>
+                <button onclick="changeBet(10)">+</button>
+            </div>
+            <button onclick="spin()" id="spin-btn">СПИН</button>
+        </div>
+
+        <!-- Барабаны -->
+        <div class="reels" id="reels">
+            <div class="reel" id="reel1"></div>
+            <div class="reel" id="reel2"></div>
+            <div class="reel" id="reel3"></div>
+            <div class="reel" id="reel4"></div>
+            <div class="reel" id="reel5"></div>
+        </div>
+
+        <!-- Результат -->
+        <div id="result"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
